@@ -5,7 +5,7 @@ Hi there, I’m Ayden Müller! 👋
 <img src="https://komarev.com/ghpvc/?username=Ayden760&style=flat-square&color=blueviolet" alt="Profile Views"/>
 </div>
 
-⸻
+
 
 👨‍💻 About Me
 
@@ -16,7 +16,7 @@ Hi there, I’m Ayden Müller! 👋
 * 🤖 Exploring AI integration and the Model Context Protocol (MCP).
 * 📚 Always learning and improving my programming skills.
 
-⸻
+
 
 🛠️ Technologies & Tools
 
@@ -38,7 +38,7 @@ Tools & Platforms
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,sqlite" />
 </p>
 
-⸻
+
 
 🚀 Featured Projects
 
@@ -60,7 +60,7 @@ Battleship game developed using C# and the MonoGame framework.
 
 C# MonoGame Object-Oriented Programming
 
-⸻
+
 
 📖 Currently Learning
 
@@ -70,7 +70,7 @@ C# MonoGame Object-Oriented Programming
 * API Design & Integration
 * AI Integration with MCP
 
-⸻
+
 
 📫 Connect with Me
 
@@ -80,7 +80,7 @@ C# MonoGame Object-Oriented Programming
 </a>
 </div>
 
-⸻
+
 
 <div align="center">
 
