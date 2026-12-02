@@ -9,7 +9,7 @@ Building applications, exploring software architecture and learning new technolo
 
 </div>
 
-⸻
+
 
 👨‍💻 About Me
 
@@ -20,7 +20,7 @@ Building applications, exploring software architecture and learning new technolo
 * 🤖 Exploring AI integration and the Model Context Protocol (MCP)
 * 📚 Continuously learning and improving my programming skills
 
-⸻
+
 
 🛠️ Tech Stack
 
@@ -42,7 +42,7 @@ Tools & Technologies
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,sqlite" />
 </p>
 
-⸻
+
 
 🚀 Featured Projects
 
@@ -60,7 +60,7 @@ Technologies & Concepts:
 * Dependency Injection
 * Unit & Integration Testing
 
-⸻
+
 
 🎓 Student-Management – Python / FastAPI
 
@@ -76,7 +76,7 @@ Technologies & Concepts:
 * Layered Architecture
 * Dependency Injection
 
-⸻
+
 
 🚢 Battleship – C# / MonoGame
 
@@ -89,7 +89,7 @@ Technologies & Concepts:
 * Object-Oriented Programming
 * Game Logic
 
-⸻
+
 
 📚 Currently Learning
 
@@ -116,17 +116,5 @@ Thanks for visiting my profile! 🚀
 Always learning. Always building.
 
 </div>
-<!--
-**Ayden760/Ayden760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
