@@ -1,14 +1,4 @@
-## Hi there 👋
-<div align="center">
-
-Hi, I’m Ayden! 👋
-
-Aspiring Software Developer | Backend Development
-
-Building applications, exploring software architecture and learning new technologies.
-
-</div>
-
+## Hi there, I'm Ayden Müller 👋
 
 
 👨‍💻 About Me
@@ -68,12 +58,11 @@ Battleship game developed with C# and MonoGame.
 * AI Integration with MCP
 
 
-<div align="center">
 
 Thanks for visiting my profile! 🚀
 
 Always learning. Always building.
 
-</div>
+
 
 
