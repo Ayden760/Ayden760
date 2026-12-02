@@ -43,53 +43,22 @@ Tools & Technologies
 </p>
 
 
-
 🚀 Featured Projects
 
-🏫 SchoolManagement – C# / ASP.NET Core
+### 🏫 [SchoolManagement](https://github.com/Ayden760/SchoolManagement)
+School management application built with C# and ASP.NET Core.
 
-A school management application built with C# and ASP.NET Core.
+`C#` `ASP.NET Core` `React` `Entity Framework Core` `SQLite`
 
-Technologies & Concepts:
+### 🎓 [Student-Management](https://github.com/Ayden760/Student-Management)
+School management application with Python backend, React frontend and MCP integration.
 
-* ASP.NET Core Web API
-* React & JavaScript
-* Entity Framework Core
-* SQLite
-* Layered Architecture
-* Dependency Injection
-* Unit & Integration Testing
+`Python` `FastAPI` `React` `TypeScript` `SQLAlchemy` `MCP`
 
+### 🚢 [Battleship](https://github.com/Ayden760/battleship-monogame)
+Battleship game developed with C# and MonoGame.
 
-
-🎓 Student-Management – Python / FastAPI
-
-A school management application with a Python backend and React frontend.
-
-Technologies & Concepts:
-
-* Python & FastAPI
-* React & TypeScript
-* SQLAlchemy & SQLite
-* REST API
-* MCP (Model Context Protocol)
-* Layered Architecture
-* Dependency Injection
-
-
-
-🚢 Battleship – C# / MonoGame
-
-A Battleship game developed with C# and the MonoGame framework.
-
-Technologies & Concepts:
-
-* C#
-* MonoGame
-* Object-Oriented Programming
-* Game Logic
-
-
+`C#` `MonoGame` `OOP`
 
 📚 Currently Learning
 
@@ -98,16 +67,6 @@ Technologies & Concepts:
 * API Design and Integration
 * AI Integration with MCP
 
-⸻
-
-📊 GitHub Statistics
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayden760&show_icons=true&theme=github_dark&hide_border=true&count_private=false" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayden760&layout=compact&theme=github_dark&hide_border=true" />
-</div>
-
-⸻
 
 <div align="center">
 
