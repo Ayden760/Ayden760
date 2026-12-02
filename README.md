@@ -1,54 +1,65 @@
-## Hi there, I'm Ayden Müller 👋
+<div align="center">
+
+Hi there, I’m Ayden Müller! 👋
+
+
+</div>
 
 
 👨‍💻 About Me
 
-* 🎓 Studying Technical Computer Science at Semper Schule Gera
-* 💻 Passionate about Software Development, especially Backend Development
-* 🚀 Developing personal projects in C# and Python
-* 🧩 Interested in Software Architecture, APIs and Database Systems
-* 🤖 Exploring AI integration and the Model Context Protocol (MCP)
-* 📚 Continuously learning and improving my programming skills
+* 🎓 Studying to become a Technical Assistant for Informatics at Semper Schule Gera.
+* 💻 Passionate about software development, especially backend development.
+* 🚀 Developing personal projects in C# and Python.
+* 🧩 Interested in software architecture, APIs and database systems.
+* 🤖 Exploring AI integration and the Model Context Protocol (MCP).
+* 📚 Continuously learning and improving my programming skills.
 
-
+⸻
 
 🛠️ Tech Stack
 
 Languages
 
-<p>
+<div align="center">
   <img src="https://skillicons.dev/icons?i=cs,py,ts,sql" />
-</p>
+</div>
 
 Frameworks & Libraries
 
-<p>
+<div align="center">
   <img src="https://skillicons.dev/icons?i=dotnet,fastapi,react" />
-</p>
+</div>
 
 Tools & Technologies
 
-<p>
+<div align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,sqlite" />
-</p>
+</div>
 
+⸻
 
 🚀 Featured Projects
 
-### 🏫 [SchoolManagement](https://github.com/Ayden760/SchoolManagement)
+🏫 SchoolManagement
+
 School management application built with C# and ASP.NET Core.
 
-`C#` `ASP.NET Core` `React` `Entity Framework Core` `SQLite`
+C# ASP.NET Core React Entity Framework Core SQLite
 
-### 🎓 [Student-Management](https://github.com/Ayden760/Student-Management)
-School management application with Python backend, React frontend and MCP integration.
+🎓 Student-Management
 
-`Python` `FastAPI` `React` `TypeScript` `SQLAlchemy` `MCP`
+School management application with a Python backend, React frontend and MCP integration.
 
-### 🚢 [Battleship](https://github.com/Ayden760/battleship-monogame)
+Python FastAPI React TypeScript SQLAlchemy MCP
+
+🚢 Battleship
+
 Battleship game developed with C# and MonoGame.
 
-`C#` `MonoGame` `OOP`
+C# MonoGame OOP
+
+⸻
 
 📚 Currently Learning
 
@@ -57,12 +68,13 @@ Battleship game developed with C# and MonoGame.
 * API Design and Integration
 * AI Integration with MCP
 
+⸻
 
+<div align="center">
 
 Thanks for visiting my profile! 🚀
 
 Always learning. Always building.
 
-
-
+</div>
 
